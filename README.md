@@ -1,67 +1,34 @@
 # CSV Quality Check
 
-A dependency-free **Python** command-line tool that checks small CSV datasets before an import or analysis. It reports missing values, duplicate records, inconsistent row widths, and numeric ranges.
+A Python script for spotting missing cells, repeated rows, and rows with the wrong number of fields. It also prints numeric counts and ranges for each column.
 
-## Quick start
+Python 3.11+, no packages needed to run it:
 
-Requires Python 3.11 or newer. No runtime packages to install.
-
-```bash
+```sh
 python3 csvcheck.py examples/sales.csv
-```
-
-```text
-Rows: 4 | Valid: 4 | Duplicates: 1
-product: missing=0, numeric=0, range=None..None
-units: missing=1, numeric=3, range=2.0..3.0
-price: missing=1, numeric=3, range=1.25..4.5
-Quality issues found
-```
-
-## Machine-readable output
-
-```bash
 python3 csvcheck.py examples/sales.csv --json
 python3 csvcheck.py examples/clean.csv --fail-on-issues
 ```
 
-The JSON report includes total rows, valid rows, duplicates, malformed-row locations, and per-column missing counts and numeric min/max values. `--fail-on-issues` is useful in an import script or CI job.
+The sales example has four rows, one duplicate, and missing values in `units` and `price`. The clean example should pass.
 
-| Exit code | Meaning |
-| --- | --- |
-| 0 | Read successfully; or no issues when strict mode is enabled |
-| 1 | Quality issues found with `--fail-on-issues` |
-| 2 | Invalid input, missing file, encoding problem, or argument error |
+By default, finding issues still exits with 0. Add `--fail-on-issues` to return 1 for missing cells, duplicates, or malformed rows. Unreadable files, invalid headers, and parse errors return 2.
 
-## How it works
+## What counts
 
-The parser reads UTF-8 CSVs, including a UTF-8 byte-order mark, with Python's `csv` module. Headers are trimmed and must be unique and non-empty. Missing values are empty or whitespace-only cells. Duplicates match the original cell strings exactly, and count repeated occurrences after the first.
+Files need a header and UTF-8 encoding; a BOM is accepted. Header names are trimmed and must be unique and nonempty. Empty or whitespace-only cells count as missing. Duplicate rows match the original strings exactly.
 
-Malformed rows contribute to the total row count but are excluded from duplicate detection and column statistics. Their line number is the physical line where the record ends, which matters for quoted multiline fields. Numeric statistics use finite floating-point values; text, `NaN`, and infinity are ignored. This does not validate a schema or infer a whole column's type.
+Malformed rows are reported but left out of column statistics. Text, NaN, and infinity don't contribute to numeric ranges. This doesn't check a schema or decide a column's type.
 
-The parser streams records, but stores unique rows for duplicate detection: memory usage grows with the number of distinct records. It is intended for small datasets. Numeric ranges use floating-point precision rather than exact decimal arithmetic.
+`csvcheck.py` uses Python's `csv` module. It keeps distinct rows in memory, so use small datasets. Numeric ranges use floating-point values.
 
-## Tests
+To run tests:
 
-```bash
+```sh
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
-Tests cover missing cells, duplicate rows, malformed widths, invalid headers, BOM/quoted fields, non-finite values, and CLI exit codes. GitHub Actions runs on Python 3.11 and 3.14.
-
-## Project layout
-
-```text
-csvcheck.py       Parser and CLI
-examples/        Clean and intentionally imperfect datasets
-tests/           Parser and subprocess tests
-```
-
-Possible extensions: configurable delimiters, schema checks, and an HTML report.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+[MIT](LICENSE)
