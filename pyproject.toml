@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-quality-check"
+version = "0.2.0"
+description = "Spot missing cells, duplicates, malformed rows, type mismatches and stray spaces in a CSV."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kenneth Park" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+csvcheck = "csvcheck:main"
+
+[project.urls]
+Repository = "https://github.com/Aye-Shun/csv-quality-check"
+
+[tool.setuptools]
+py-modules = ["csvcheck"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
