@@ -1,0 +1,7 @@
+id,customer,email,signup_date,orders,active
+1,Ana Lopez,ana@example.com,2026-01-15,3,true
+2, Ben Okafor,ben@example.com,2026-02-03,N/A,false
+3,Chen Wei,chen@example.com,2026-13-01,5,true
+4,Dana Fox,,2026-03-22,2,yes
+5,Eli Brandt,eli@example.com,2026-04-09,7
+3,Chen Wei,chen@example.com,2026-13-01,5,true
