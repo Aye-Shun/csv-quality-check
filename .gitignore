@@ -7,3 +7,5 @@ node_modules/
 coverage/
 .DS_Store
 .sessions.json
+build/
+*.egg-info/
