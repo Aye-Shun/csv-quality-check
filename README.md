@@ -100,6 +100,6 @@ pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
-The tests also run on GitHub Actions with Python 3.11 and 3.13. They cover odd quoting, encodings, exit codes, the exact output of the customers example, and what happens when `head` closes the pipe early.
+The tests also run on GitHub Actions with Python 3.11, 3.13 and 3.14. They cover odd quoting, encodings, exit codes, the exact output of the customers example, and what happens when `head` closes the pipe early.
 
 [MIT](LICENSE)
