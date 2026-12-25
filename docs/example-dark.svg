@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="262" viewBox="0 0 836 262" role="img" aria-labelledby="t">
+<title id="t">The example file with its problems marked: units is missing on line 3, line 4 repeats line 2, and price is missing on line 5</title>
+<rect x="0.5" y="0.5" width="835" height="261" rx="10" fill="#0d1117" stroke="#3d444d" />
+<rect x="56" y="25" width="464" height="42" rx="0" fill="#151b23" stroke="none" />
+<rect x="56" y="152" width="464" height="42" rx="0" fill="#33200f" stroke="none" />
+<text x="40" y="53" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">1</text>
+<text x="74" y="53" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f0f6fc" text-anchor="start">product</text>
+<text x="264" y="53" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f0f6fc" text-anchor="start">units</text>
+<text x="384" y="53" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#f0f6fc" text-anchor="start">price</text>
+<path d="M56 68.5H520" stroke="#3d444d"/>
+<text x="40" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">2</text>
+<text x="74" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">Notebook</text>
+<text x="264" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">3</text>
+<text x="384" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">4.50</text>
+<path d="M56 110.5H520" stroke="#3d444d"/>
+<text x="40" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">3</text>
+<text x="74" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">Pen</text>
+<rect x="258" y="118" width="92" height="26" rx="5" fill="#33200f" stroke="#f0883e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="384" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">1.25</text>
+<path d="M56 152.5H520" stroke="#3d444d"/>
+<text x="40" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">4</text>
+<text x="74" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">Notebook</text>
+<text x="264" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">3</text>
+<text x="384" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">4.50</text>
+<path d="M56 194.5H520" stroke="#3d444d"/>
+<text x="40" y="221" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">5</text>
+<text x="74" y="221" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">Folder</text>
+<text x="264" y="221" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#f0f6fc" text-anchor="start">2</text>
+<rect x="378" y="202" width="92" height="26" rx="5" fill="#33200f" stroke="#f0883e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M56 236.5H520" stroke="#3d444d"/>
+<path d="M56.5 26V236" stroke="#3d444d"/>
+<path d="M246.5 26V236" stroke="#3d444d"/>
+<path d="M366.5 26V236" stroke="#3d444d"/>
+<path d="M520.5 26V236" stroke="#3d444d"/>
+<path d="M528 131H554" stroke="#f0883e" stroke-width="2"/><circle cx="558" cy="131" r="4" fill="#f0883e"/>
+<text x="574" y="136.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="start">Missing</text>
+<text x="812" y="136.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">units</text>
+<path d="M528 173H554" stroke="#f0883e" stroke-width="2"/><circle cx="558" cy="173" r="4" fill="#f0883e"/>
+<text x="574" y="178.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="start">Repeated row</text>
+<text x="812" y="178.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">same as line 2</text>
+<path d="M528 215H554" stroke="#f0883e" stroke-width="2"/><circle cx="558" cy="215" r="4" fill="#f0883e"/>
+<text x="574" y="220.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#f0f6fc" text-anchor="start">Missing</text>
+<text x="812" y="220.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#9198a1" text-anchor="end">price</text>
+</svg>

@@ -2,6 +2,10 @@
 
 A Python script that reads a CSV file and points to the lines with problems: empty cells, repeated rows, and rows with too many or too few fields. It needs Python 3.11 or newer and no packages.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/example-dark.svg"><img src="docs/example-light.svg" alt="The example file with its problems marked: units is missing on line 3, line 4 repeats line 2, and price is missing on line 5."></picture>
+
+The report for that file:
+
 ```
 $ python3 csvcheck.py examples/sales.csv
 Rows: 4 | Valid: 4 | Duplicates: 1
